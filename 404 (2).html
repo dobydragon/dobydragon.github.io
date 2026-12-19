@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>الصفحة مش متاحة · Page not found</title>
+<style>
+  html,body{margin:0;height:100%;background:#0f1115;color:#e8eaed;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+  .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px}
+  .box{max-width:520px;text-align:center}
+  h1{font-size:20px;margin:0 0 10px;font-weight:600}
+  p{margin:0 0 18px;color:#a9b0bb}
+  a{color:#7fb2ff;text-decoration:none}
+  a:hover{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="box">
+    <h1>الصفحة دي مش متاحة هنا · This page isn't here</h1>
+    <p>افتح البورتفوليو أو فهرس المواقع من تحت.</p>
+    <p><a href="https://dobydragon.github.io/abdullah-portfolio/">البورتفوليو</a> &nbsp;·&nbsp; <a href="https://dobydragon.github.io/websites/">فهرس المواقع</a></p>
+  </div>
+</div>
+<script>
+(function(){
+  var map = {
+    "elsewedy-sawa-portfolio":"/websites/elsewedy-sawa-portfolio/",
+    "zad-hr-portfolio":"/websites/zad-hr-portfolio/",
+    "aman-portfolio":"/websites/aman-portfolio/",
+    "tweety-portfolio":"/websites/tweety-portfolio/",
+    "borsa-halal":"/websites/borsa-halal/",
+    "mrs-developments":"/websites/mrs-developments/",
+    "viale-home":"/websites/viale-home/"
+  };
+  var seg = location.pathname.split("/").filter(Boolean)[0] || "";
+  var to = map[seg.toLowerCase()];
+  if (to) location.replace("https://dobydragon.github.io" + to);
+})();
+</script>
+</body>
+</html>
